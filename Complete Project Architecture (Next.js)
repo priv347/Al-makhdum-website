@@ -1,0 +1,21 @@
+al-makhdum-export/
+├── src/
+│   ├── app/
+│   │   ├── (admin)/             # Protected CMS routes
+│   │   │   ├── dashboard/       # Lead inbox & stats
+│   │   │   ├── products/        # Product manager
+│   │   │   └── layout.tsx       # Admin sidebar
+│   │   ├── (public)/            # Public-facing site
+│   │   │   ├── products/
+│   │   │   │   └── [slug]/      # Dynamic SEO product pages
+│   │   │   ├── about/
+│   │   │   ├── contact/
+│   │   │   └── page.tsx         # The Core Homepage
+│   ├── components/
+│   │   ├── ui/                  # Buttons, Inputs, Modals
+│   │   ├── sections/            # Hero, TrustBar, ProductGrid
+│   │   └── forms/               # RFQ Form, Lead Capture
+│   ├── lib/
+│   │   ├── firebase.ts          # DB connection
+│   │   └── types.ts             # TypeScript interfaces
+└── tailwind.config.ts           # Branding colors (Green/Gold)
