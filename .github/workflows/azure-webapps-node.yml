@@ -1,0 +1,28 @@
+# No code needed for the explanation of "where to apply codes," but providing a structural skeleton.
+# This serves as a "Deployment Package" guide for the user.
+
+import os
+
+def create_project_manifest():
+    manifest = """
+    # AL-MAKHDUM TRADING - WEB DEPLOYMENT STEPS
+    
+    1. SETUP ENVIRONMENT:
+       - Install Node.js
+       - Run: npx create-next-app@latest al-makhdum-web
+       
+    2. APPLY STYLING:
+       - Copy Tailwind config with Green/Gold/White palette.
+       
+    3. ADD COMPONENTS:
+       - Place Hero.tsx, ProductCard.tsx, and RFQForm.tsx into /components.
+       
+    4. CONNECT DATABASE:
+       - Create a Firebase project and paste credentials in /lib/firebase.ts.
+       
+    5. DEPLOY:
+       - Push to GitHub and connect to Vercel for live hosting.
+    """
+    return manifest
+
+print(create_project_manifest())
